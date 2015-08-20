@@ -8,7 +8,7 @@ Cardirector Network provides a set of APIs for programming applications that use
 * [CAbstractPacketParser](CAbstractPacketParser)
 * [CJsonPacketParser](CJsonPacketParser)
 * [CPacket](CPacket)
-* CPacketRouter
+* [CPacketRouter](CPacketRouter)
 * CTcpServer
 * CTcpSocket
 * CWifiManager

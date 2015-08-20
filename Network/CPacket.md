@@ -2,8 +2,12 @@
 
 # CPacket
 The CPacket class represents a packet transfered via the network. A packet contains one command and its corresponding parameters (possibly empty).
+
 For asynchronized communication, the sender simply sends notification (TYPE_NOTIFICATION) packets.
+
 For synchronized communication, the sender waits for a reply (TYPE_REPLY) packet after sending a request (TYPE_REQUEST) packet.
+
+For most cases, you won't need to use CPacket, but CPacketRouter and QVariant instead.
 
 ## Public Types
 	enum Type {TYPE_NOTIFICATION, TYPE_REQUEST, TYPE_REPLY};
