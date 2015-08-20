@@ -2,8 +2,8 @@
 
 # CAbstractPacketParser
 
-The CAbstractPacketParser defines the basic functionality of a packet parser, which converts structural data, i.e, [CPacket]() into string representations so as to be transfered via sockets.
-CAbstractPacketParser is the base class for [CJsonPacketParser](). You may implement your own parser by inheriting CAbstractPacketParser and apply it to [CPacketRouter]().
+The CAbstractPacketParser defines the basic functionality of a packet parser, which converts structural data, i.e, [CPacket][] into string representations so as to be transfered via sockets.
+CAbstractPacketParser is the base class for [CJsonPacketParser][]. You may implement your own parser by inheriting CAbstractPacketParser and apply it to [CPacketRouter][].
 
 ## Public Functions
 	CAbstractPacketParser();
@@ -18,10 +18,10 @@ Create a new abstract packet parser.
 Destroys a packet parser.
 
 ### virtual CPacket parse(const QByteArray &data) = 0;
-Converts a raw string representation into a [CPacket]().
+Converts a raw string representation into a [CPacket][].
 
 ### virtual QByteArray parse(const CPacket &packet) = 0;
-Converts a [CPacket]() into a string representation.
+Converts a [CPacket][] into a string representation.
 
 [CJsonPacketParser]: CJsonPacketParser
 [CPacketRouter]: CPacketRouter
