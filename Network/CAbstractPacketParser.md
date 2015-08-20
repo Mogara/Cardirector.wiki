@@ -2,7 +2,7 @@
 
 # CAbstractPacketParser
 
-The CAbstractPacketParser defines the basic functionality of a packet parser, which converts structural data, i.e, [CPacket][] into string representations so as to be transfered via sockets.
+The CAbstractPacketParser defines the basic functionality of a packet parser, which converts structural data, i.e, [CPacket][] into string representations so as to be transfered via sockets and string representations into [CPacket][] objects.
 CAbstractPacketParser is the base class for [CJsonPacketParser][]. You may implement your own parser by inheriting CAbstractPacketParser and apply it to [CPacketRouter][].
 
 ## Public Functions
