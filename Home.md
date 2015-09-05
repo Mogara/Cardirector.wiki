@@ -1,7 +1,7 @@
 # Cardirector Documentation
 
 ## Getting Started
-* Getting Started with Cardirector
+* [Getting Started with Cardirector](GettingStarted)
 * Examples & Tutorials
 * Supported Platforms
 * Cardirector Licensing
