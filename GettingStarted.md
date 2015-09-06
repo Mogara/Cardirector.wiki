@@ -16,24 +16,18 @@
 
 6. For different target OS, you'll get corresponding static library files in ~/lib/.
 
-7. You may need dynamic library files instead. Edit Cardirector.pro, removing staticlib from CONFIG, i.e, remove or comment
-
-the line
+7. You may need dynamic library files instead. Edit Cardirector.pro, removing staticlib from CONFIG, i.e, remove or comment the line below and then execute qmake again.
 
 	CONFIG += staticlib
-
-and then execute qmake again.
 
 8. After rebuilding, you'll find *.dll in ~/bin/ and *.lib in ~/lib/ targeting Windows, and *.so or *.dylib in ~/lib/ for other operating systems.
 
 ## Apply Cardirector to Your Project
 1. Copy or move ~ into your Qt project.
 
-2. If you intend to use the static library of Cardirector, you'll have to add
+2. If you intend to use the static library of Cardirector, you'll have to add the line below in your .pro
 
-DEFINES += MCD_STATIC
-
- in your .pro
+	DEFINES += MCD_STATIC
 
 3. Configure INCLUDEPATH, adding Cardirector/include/ as one of your include path.
 
